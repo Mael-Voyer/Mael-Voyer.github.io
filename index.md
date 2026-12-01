@@ -1,6 +1,6 @@
 ---
 layout: profile
-title: Exoplanet atmospheres
+title: Maël Voyer's Academic Website
 home: true
 ---
 <section class="hero"><div><h1>Maël Voyer</h1><p class="role">Postdoctoral researcher in astrophysics · CNRS & CEA Saclay</p><p>I use the James Webb Space Telescope to study the atmospheres of giant exoplanets and brown dwarfs. I focus on questions concerning the physics of atmospheres from understanding the mechanisms governing their structures to the identifying the properties inherited from their formations. Employing data-driven methodologies, I develop techniques to step back from individual target interpretation to population-level studies.  What</p><p>I follow the observations from detector images to atmospheric interpretation and develop open-source tools for <a href="https://www.taurex.space/"> TauREx</a> and the JWST pipeline. I’m now extending my work on directly imaged companions to comparisons across the populations of transiting planets.</p><div class="actions"><a href="projects.html">Explore my research</a>{% include cv-download.html %}<a href="publications.html">Publications</a></div></div>
