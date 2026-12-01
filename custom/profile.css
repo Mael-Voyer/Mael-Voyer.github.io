@@ -53,7 +53,7 @@ body > footer {
   }
 
   body::before {
-    right: calc(20% + 570px);
+    right: calc(21% + 570px);
     background: linear-gradient(to left, #fafaf6, transparent);
   }
 
