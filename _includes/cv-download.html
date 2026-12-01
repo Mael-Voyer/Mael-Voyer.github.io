@@ -1,0 +1,2 @@
+{% assign cv = site.static_files | where: "path", "/assets/Mael_Voyer_CV.pdf" | first %}
+{% if cv %}<a class="button" href="{{ cv.path | relative_url }}" download>Download CV (PDF)</a> <small>Updated {{ cv.modified_time | date: "%B %Y" }}</small>{% elsif page.title == "CV & contact" %}<span class="muted">CV available on request.</span>{% else %}<a class="button" href="{{ '/cv.html' | relative_url }}">CV &amp; contact</a>{% endif %}

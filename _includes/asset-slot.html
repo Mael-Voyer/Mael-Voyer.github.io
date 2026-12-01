@@ -1,0 +1,2 @@
+{% assign supplied = site.static_files | where: "path", include.file | first %}
+{% if supplied %}<img class="slot {{ include.kind }}" src="{{ supplied.path | relative_url }}" alt="{{ include.alt | escape }}">{% else %}<div class="slot empty {{ include.kind }}"><span>{{ include.label }}</span></div>{% endif %}
