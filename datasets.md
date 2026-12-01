@@ -3,7 +3,12 @@ layout: profile
 title: Software & data
 permalink: /datasets.html
 ---
-## TauREx-PCQ and the aerosol grids
+<style>
+h2:has(.software-mark) { display: flex; align-items: center; gap: 1rem; }
+h2 .software-mark { order: -1; flex: none; width: clamp(3rem, 8vw, 5rem); height: clamp(3rem, 8vw, 5rem); object-fit: contain; }
+</style>
+
+## TauREx-PCQ and the aerosol grids <img class="software-mark" alt="" src="{{ '/assets/logos/taurex-pcq_logo.jpg' | relative_url }}">
 
 I developed TauREx-PCQ to fit clouds without repeating a Mie calculation for every atmospheric model. The grids tabulate extinction efficiency, scattering efficiency and the scattering asymmetry parameter across particle radius and wavelength. The paper covers seven condensate materials, including silicates and Titan tholins. The collection also includes water ice.
 
@@ -19,7 +24,7 @@ pip install taurex-pcq
 
 Download the extinction grid for your condensate, then set `mie_species_path` to its local HDF5 path in the linked example. The species, mean particle radius and cloud pressure can be set independently for each cloud.
 
-## TauREx N-point chemistry
+## TauREx N-point chemistry <img class="software-mark" alt="" src="{{ '/assets/logos/npoint.png' | relative_url }}">
 {: #npoint-chemistry}
 
 I developed this TauREx 3 plugin to test how a molecule’s abundance varies with altitude. It retrieves the volume mixing ratio at a set of pressure levels and interpolates between them in log pressure and log abundance. Each molecule can use its own profile, so a retrieval can fit a vertical water gradient while keeping methane vertically uniform.
@@ -28,6 +33,6 @@ The [four-node water example](https://github.com/Mael-Voyer/taurex-NPointChemist
 
 [Source code and installation instructions](https://github.com/Mael-Voyer/taurex-NPointChemistry#installation)
 
-## TauREx and directly imaged planets
+## TauREx and circumplanetary disks <img class="software-mark" alt="" src="{{ '/assets/logos/taurex-disk_logo.jpg' | relative_url }}">
 
 I contribute to [TauREx](https://github.com/ucl-exoplanets/taurex3) and develop extensions for directly imaged spectra. My TauREx-disk models combine atmospheric emission with a thermal continuum or emission from silicate particles in a circumplanetary disk. [Research context](projects.html#aerosol-retrievals).
