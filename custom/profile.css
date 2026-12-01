@@ -35,14 +35,17 @@ header{border-bottom:1px solid var(--line)}nav,main,footer{max-width:1140px;marg
     border-radius: 6px;
     pointer-events: none;
   }
+  .hero::before, .hero::after {
+    background-position: left center;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, black 24%, black 76%, transparent);
+    mask-image: linear-gradient(to bottom, transparent, black 24%, black 76%, transparent);
+  }
   .hero::before {
     right: calc(100% + 3rem);
-    background-position: left center;
-    mask-image: linear-gradient(to right, #000 45%, transparent);
   }
   .hero::after {
     left: calc(100% + 3rem);
-    background-position: right center;
-    mask-image: linear-gradient(to left, #000 45%, transparent);
+    transform: scaleX(-1);
   }
 }
+
