@@ -1,18 +1,18 @@
 - id: cold-companion
-  title: What is in the atmosphere of a cold giant planet?
+  title: Atmospheric structure of a cold giant planet.
   file: /assets/figures/wd0806-spectrum.jpeg
   label: WD 0806−661 b spectrum
   alt: Mid-infrared spectrum of WD 0806−661 b with water, ammonia and methane bands labelled
-  summary: I used JWST/MIRI to measure water, ammonia and methane in the atmosphere of WD 0806−661 b, a giant planet orbiting a white dwarf.
+  summary: I used JWST/MIRI to characterize the atmosphere of WD 0806−661 b, a giant planet orbiting a white dwarf. I presented the first evidence for an increase of ammonia with altitude hinting at a decrease in the vertical mixing strengh.
 - id: comparative-spectroscopy
   title: How do clouds and chemistry change as planets cool?
   file: /assets/figures/exomiri-spectra.png
   label: EXOMIRI spectral sequence
   alt: Four EXOMIRI spectra arranged by temperature on a common wavelength axis
-  summary: I led the comparative MIRI-LRS analysis of four directly imaged objects spanning roughly 300 to 2,000 K.
+  summary: I led the comparative MIRI-LRS analysis of four directly imaged objects spanning roughly 300 to 2 000 K. This analysis reveals a significant weakening of the vertical mixing after the L/T transition and varying cloud properties across the sample.
 - id: aerosol-retrievals
   title: How can we model several cloud species in one retrieval?
   file: /assets/figures/pcq-benchmark.png
   label: Aerosol retrieval benchmark
   alt: Runtime comparison for retrievals using direct Mie calculations and precomputed aerosol grids
-  summary: I developed TauREx-PCQ to interpolate aerosol optical properties. In our four-cloud benchmark, retrievals ran 17 times faster.
+  summary: I developed TauREx-PCQ to interpolate aerosol optical properties. In our four-cloud benchmark, retrievals ran 17 times faster enabling complex retrievals with several cloud species for the JWST and Ariel era.
