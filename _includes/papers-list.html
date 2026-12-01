@@ -1,0 +1,1 @@
+{% for paper in site.data.selected_papers limit:include.limit %}<article class="entry"><strong>{{ paper.authors | escape }}</strong><h3><a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a></h3><p><i>{{ paper.journal | escape }}</i></p><p>{{ paper.result }}</p></article>{% endfor %}
