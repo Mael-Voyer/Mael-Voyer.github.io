@@ -1,0 +1,15 @@
+- authors: Voyer & Changeat (2026)
+  title: Precomputed aerosol extinction, scattering, and asymmetry grids for scalable atmospheric retrievals
+  journal: Astronomy & Astrophysics, 707, A127
+  doi: 10.1051/0004-6361/202558469
+  result: Precomputing aerosol optical properties preserved the retrieved atmospheric parameters while reducing the cost of fitting several cloud species.
+- authors: Voyer et al. (2025)
+  title: 'MIRI-LRS Spectrum of a Cold Exoplanet around a White Dwarf: Water, Ammonia, and Methane Measurements'
+  journal: The Astrophysical Journal Letters, 982, L38
+  doi: 10.3847/2041-8213/adbd46
+  result: The mid-infrared spectrum of WD 0806−661 b provided abundance measurements for three molecules in a cold giant atmosphere.
+- authors: Ravet et al. (2026)
+  title: Panchromatic view of the frigid Jovian exoplanet COCONUTS-2 b
+  journal: Astronomy & Astrophysics, 710
+  doi: 10.1051/0004-6361/202658927
+  result: A complementary co-authored study of another cold giant companion across a broad wavelength range.
