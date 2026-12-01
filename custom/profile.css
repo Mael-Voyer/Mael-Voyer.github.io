@@ -62,3 +62,36 @@ body > footer {
     background: linear-gradient(to right, #fafaf6, transparent);
   }
 }
+
+/* Let prose and figure wrappers use the full reading panel. */
+main p:not(.poster-gallery p) {
+  max-width: none;
+}
+
+/* Justify prose on larger screens; keep narrow columns easy to read. */
+@media (min-width: 751px) {
+  main p:not(.poster-gallery p, .cards p, .actions, .role) {
+    text-align: justify;
+    hyphens: auto;
+  }
+}
+
+/* Center each research plot within the full width of its tab. */
+main .research-topic a:has(> img:only-child) {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+main .research-topic img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+
+main .tutorial {
+  margin-inline: auto;
+}
+
