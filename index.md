@@ -1,0 +1,17 @@
+---
+layout: profile
+title: Exoplanet atmospheres
+home: true
+---
+<section class="hero"><div><h1>Maël Voyer</h1><p class="role">Postdoctoral researcher in astrophysics · CEA Saclay</p><p>I use the James Webb Space Telescope to study the atmospheres of giant exoplanets and brown dwarfs. How do their clouds and chemistry change as these worlds cool?</p><p>I follow the observations from detector images to atmospheric interpretation and develop open-source tools for TauREx. I’m now extending my work on directly imaged companions to comparisons across populations of transiting planets.</p><div class="actions"><a href="projects.html">Explore my research</a>{% include cv-download.html %}<a href="publications.html">Publications</a></div></div>
+{% include asset-slot.html file="/assets/figures/storm-planet.png" kind="cover" label="Storm planet illustration" alt="Artist’s impression of a storm-covered giant planet and its circumplanetary ring" %}
+</section>
+<h2>Featured research</h2><div class="cards">
+{% for item in site.data.features %}
+<article>{% include asset-slot.html file=item.file label=item.label alt=item.alt %}<h3><a href="projects.html#{{ item.id }}">{{ item.title }}</a></h3><p>{{ item.summary }}</p></article>
+{% endfor %}</div>
+<p><strong>Software release</strong> · My new TauREx plugin retrieves vertical abundance profiles for individual molecules. <a href="datasets.html#npoint-chemistry">Explore N-point chemistry</a>.</p>
+<p><strong>Dataset update</strong> · Water-ice optical properties are now available alongside the silicate and tholin grids. <a href="datasets.html">Explore the aerosol grids</a>.</p>
+<h2>Selected publications</h2>
+{% include papers-list.html limit=2 %}
+<a href="publications.html">All selected publications</a>

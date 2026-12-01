@@ -1,0 +1,17 @@
+title: Maël Voyer
+description: Exoplanet atmospheres, JWST spectroscopy and atmospheric retrievals at CEA Saclay.
+url: https://mael-voyer.github.io
+baseurl: ""
+markdown: kramdown
+navbar-links:
+  Research: /projects.html
+  Publications: /publications.html
+  Software & data: /datasets.html
+  Posters: /posters.html
+  Teaching: /teaching.html
+  CV & contact: /cv.html
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
