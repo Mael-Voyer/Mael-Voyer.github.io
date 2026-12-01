@@ -41,3 +41,24 @@ body > footer {
   width: 100%;
 }
 
+@media (min-width: 1140px) {
+  body::before,
+  body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 20px;
+    pointer-events: none;
+  }
+
+  body::before {
+    right: calc(50% + 570px);
+    background: linear-gradient(to left, #fafaf6, transparent);
+  }
+
+  body::after {
+    left: calc(50% + 570px);
+    background: linear-gradient(to right, #fafaf6, transparent);
+  }
+}
