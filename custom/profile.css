@@ -23,7 +23,7 @@ header{border-bottom:1px solid var(--line)}nav,main,footer{max-width:1140px;marg
 
 /* The viewport holds one planet behind the shared reading panel. */
 html {
-  background: url("../assets/figures/full_planet.png") center / cover no-repeat fixed;
+  background: url("../assets/figures/storm_planet_60pct_blended.png") center / cover no-repeat fixed;
 }
 body {
   max-width: 1140px;
@@ -53,12 +53,12 @@ body > footer {
   }
 
   body::before {
-    right: calc(50% + 570px);
+    right: calc(20% + 570px);
     background: linear-gradient(to left, #fafaf6, transparent);
   }
 
   body::after {
-    left: calc(50% + 570px);
+    left: calc(80% + 570px);
     background: linear-gradient(to right, #fafaf6, transparent);
   }
 }
