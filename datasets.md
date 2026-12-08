@@ -10,9 +10,9 @@ h2 .software-mark { order: -1; flex: none; width: clamp(3rem, 8vw, 5rem); height
 
 ## TauREx-PCQ and the aerosol grids <img class="software-mark" alt="" src="{{ '/assets/logos/taurex-pcq_logo.jpg' | relative_url }}">
 
-I developed TauREx-PCQ to fit clouds without repeating a Mie calculation for every atmospheric model. The grids tabulate extinction efficiency, scattering efficiency and the scattering asymmetry parameter across particle radius and wavelength. The paper covers seven condensate materials, including silicates, Titan tholins. The collection also includes water ice. The grids have created significant interest in the community with already >2 000 downloads.
+I developed TauREx-PCQ to fit clouds without repeating a Mie calculation for every atmospheric model. The grids tabulate extinction efficiency, scattering efficiency and the scattering asymmetry parameter across particle radius and wavelength. The paper covers seven condensate materials, including silicates, Titan tholins. The collection now also includes water ice, Fe, KCl, Na2S, MgFeSiO4, SiC, and Al2O3. The grids have created significant interest in the community with already >2 000 downloads.
 
-[Download the grids](https://zenodo.org/records/18784056) · [Source code and example parameter file](https://github.com/groningen-exoatmospheres/taurex-PCQ#-usage-example-in-a-taurex-parameter-file-or-parfile) · [Cite Voyer & Changeat (2026)](https://doi.org/10.1051/0004-6361/202558469) ·[Research context](projects.html#aerosol-retrievals)
+[Download the grids](https://zenodo.org/records/24947225) · [Source code and example parameter file](https://github.com/groningen-exoatmospheres/taurex-PCQ#-usage-example-in-a-taurex-parameter-file-or-parfile) · [Cite Voyer & Changeat (2026)](https://doi.org/10.1051/0004-6361/202558469) ·[Research context](projects.html#aerosol-retrievals)
 
 ### Use the grids
 
