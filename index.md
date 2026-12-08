@@ -14,7 +14,7 @@ home: true
 <article>{% include asset-slot.html file=item.file label=item.label alt=item.alt %}<h3><a href="projects.html#{{ item.id }}">{{ item.title }}</a></h3><p>{{ item.summary }}</p></article>
 {% endfor %}</div>
 <p><strong>Software release</strong> · My new TauREx plugin retrieves vertical abundance profiles for individual molecules. <a href="datasets.html#npoint-chemistry">Explore N-point chemistry</a>.</p>
-<p><strong>Dataset update</strong> · Water-ice optical properties are now available alongside the silicate and tholin grids. <a href="datasets.html">Explore the aerosol grids</a>.</p>
+<p><strong>Dataset update</strong> · Fe, Na2S, KCl, MgFeSiO4, SiC and Al2O3 optical properties are now available alongside the silicate and tholin grids. <a href="datasets.html">Explore the aerosol grids</a>.</p>
 <h2>Selected publications</h2>
 {% include papers-list.html limit=2 %}
 <a href="publications.html">All selected publications</a>
